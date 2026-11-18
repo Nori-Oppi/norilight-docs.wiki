@@ -1,3 +1,5 @@
+![Norishine on your gaming PC streams video and audio to Norilight; Norilight sends input, network reports and host management back](images/norishine-norilight.png)
+
 ## Profiles, monitors and streams
 
 - **One profile per use.** Each profile keeps its own streaming settings and target

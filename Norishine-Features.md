@@ -1,3 +1,5 @@
+![Norishine on your gaming PC streams video and audio to Norilight; Norilight sends input, network reports and host management back](images/norishine-norilight.png)
+
 ## Games, desktops and displays
 
 - **Stream your PC.** Hardware-accelerated game and desktop streaming from Apollo and
