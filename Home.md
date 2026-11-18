@@ -2,8 +2,6 @@ Documentation for **Norilight**, the streaming client, and **Norishine**, the ho
 they stream games and desktops from your gaming PC to another computer, with the host managed
 from the client and streams that tune themselves to the network.
 
-![Norilight and Norishine](images/nori-overview.svg)
-
 ## Start here
 
 * **[Setup Guide](Setup-Guide)**: install the host and the client, pair them, and stream

@@ -1,5 +1,3 @@
-![Norilight and Norishine connection overview](images/nori-overview.svg)
-
 ## Profiles, monitors and streams
 
 - **One profile per use.** Each profile keeps its own streaming settings and target
