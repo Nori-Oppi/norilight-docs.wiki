@@ -50,6 +50,9 @@ nothing helps, open an issue on
 - **No sound**: check the audio device the host plays to (Norishine's audio settings) and
   the volume on both PCs. Some apps only pick their audio device when they start, so
   restart the app.
+- **"Audio unavailable" in the stream window**: Norilight couldn't open this PC's audio
+  device. Check that one is connected and enabled in Windows' sound settings, then start
+  the stream again. Sound starts a moment after the picture; that's normal.
 - **Crackling**: usually the network or a busy host, as with stutter above.
 
 ## Input
