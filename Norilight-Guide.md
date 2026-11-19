@@ -63,6 +63,33 @@ starts a bit higher (except with Performance, which keeps its lower start). Tuni
 what's in the profile. The details are in Norishine's
 [AUTOTUNE.md](https://github.com/Nori-Oppi/Norishine/blob/master/docs/AUTOTUNE.md).
 
+## Optimise
+
+**Optimise** (a Norishine host's menu) finds the best settings for the active profile and
+that host. It runs about four short test streams of a moving test picture on the host, each
+ten seconds, and measures what reaches the screen:
+
+1. Each codec both PCs can do (H.264, HEVC, AV1) at the profile's resolution, frame rate
+   and bitrate.
+2. If none keeps up, a lower frame rate (60 fps), then 1080p.
+3. Higher bitrates with the best one, while they still keep up.
+
+A stream **keeps up** when at least 90 % of the frames are shown, at most 1 % are lost on
+the network and at most 2 % are dropped for smoothness. Among those, the profile's
+[Tuning](#tuning) goal decides: **Performance** takes the lowest latency (host, decoding and
+rendering per frame), **Quality** the most efficient codec (AV1, then HEVC, then H.264),
+**Balanced** and **Off** the most efficient one within 1 ms of the lowest latency; then the
+highest bitrate.
+
+**Save** writes the codec, bitrate (and resolution or frame rate, if they had to drop) to
+the profile and turns off the automatic bitrate, so Tuning no longer picks those for this
+profile. **Undo Optimise** puts the earlier values back.
+
+On hosts where this device has the **Change Host Settings** permission, Optimise first runs
+the host's [encoder test](Norishine-Guide#encoder-test) and offers its preset under
+**Host**, with **Apply** and **Undo**. Quit any running app on the host first; leave the PC
+alone while it runs.
+
 ## Adaptive bitrate
 
 On a Norishine host, a stream follows the network: when frames are lost or the round-trip

@@ -171,6 +171,21 @@ few streams the host may recommend encoder settings at the top of Settings, unde
 **Apply** changes them, **Undo** puts the earlier values back. Norilight's Tuning goal also
 picks the encoder preset for its own streams. Details in [AUTOTUNE.md](https://github.com/Nori-Oppi/Norishine/blob/master/docs/AUTOTUNE.md).
 
+## Encoder test
+
+**Test encoder** (Settings, under **Optimise**, and in the setup wizard's encoder step)
+finds the best encoder preset for this PC. A moving test picture covers the screen for
+about ten seconds while the host encodes it with each preset, from the fastest to the
+highest quality it would recommend. The table shows the time each one needs per frame (95 %
+of frames were faster). The pick is the highest-quality preset that stays well within a
+frame at 60 fps (under 6.7 ms), so streams keep up with room to spare. **Apply** saves it;
+**Undo** under **Recommended** puts the earlier preset back. It takes effect after the host
+restarts.
+
+The test can't run during a stream, and streams can't start while it runs. Norilight runs
+the same test from a host's **Optimise** page (with the **Change Host Settings** permission),
+together with its own test streams; see [Norilight's guide](Norilight-Guide#optimise).
+
 ## Troubleshooting
 
 - **Close the running app**: when a client says an app is still running. Streams of it end.
