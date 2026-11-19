@@ -160,8 +160,11 @@ Every setting is explained in [Settings](https://github.com/Nori-Oppi/Norishine/
 for the same text. Search (press `/`) covers all settings, advanced ones too. **Show advanced
 settings** adds the rarely needed ones to each page, and shows each setting's name in
 `sunshine.conf` on hover. Pages under **Expert** are for working around specific problems.
-Most changes take effect after the host restarts: **Save and restart** does both, **Save
-only** keeps them for the next restart. Ctrl+S saves.
+Encoder settings, error correction and the bitrate limits take effect as soon as they're
+saved, also in streams that are running: the picture pauses for a moment while the encoder
+starts again, and nobody has to reconnect. Most other changes take effect after the host
+restarts: **Save and restart** does both, **Save only** keeps them for the next restart.
+Ctrl+S saves.
 
 ## Tuning
 
@@ -179,8 +182,7 @@ about ten seconds while the host encodes it with each preset, from the fastest t
 highest quality it would recommend. The table shows the time each one needs per frame (95 %
 of frames were faster). The pick is the highest-quality preset that stays well within a
 frame at 60 fps (under 6.7 ms), so streams keep up with room to spare. **Apply** saves it;
-**Undo** under **Recommended** puts the earlier preset back. It takes effect after the host
-restarts.
+**Undo** under **Recommended** puts the earlier preset back. It takes effect at once.
 
 The test can't run during a stream, and streams can't start while it runs. Norilight runs
 the same test from a host's **Optimise** page (with the **Change Host Settings** permission),
