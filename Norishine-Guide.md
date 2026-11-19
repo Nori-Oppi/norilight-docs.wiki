@@ -243,7 +243,8 @@ it: on the host PC, open a Command Prompt as administrator, run
 an **Update** button. This works from any device that can open the web UI, so you don't
 need to be at the PC. The host downloads the installer, checks it against the checksum
 GitHub publishes, and installs it. Streams end while the host restarts, which takes about a
-minute; the page follows along and says when the new version is running. Afterwards the
+minute (Norilight waits and starts the stream again by itself); the page follows along and
+says when the new version is running. Afterwards the
 service is started again even if the installer failed, and the home page says what went
 wrong (details in `config\updates\update.log` in the install folder). Clients with
 **Change** host management permission can start an update too (`POST /api/v1/update`).
